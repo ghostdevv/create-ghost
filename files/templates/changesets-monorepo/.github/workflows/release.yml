@@ -39,7 +39,7 @@ jobs:
             #   run: pnpm build
 
             - name: Create Release Pull Request
-              uses: changesets/action@63a615b9cd06ba9a3e6d13796c7fbcb080a60a0b # v1.8.0
+              uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
               with:
                   publish: pnpm changeset publish
               env:
